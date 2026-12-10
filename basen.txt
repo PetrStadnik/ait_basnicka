@@ -5,7 +5,7 @@ Znám křišťálovou studánku,
 kde nejhlubší je les,
 tam roste tmavé kapradí
 a vůkol rudý vřes.
-
+comment
 Když usnou lesy hluboké
 a kolem ticho jest,
 tu nebesa i studánka
